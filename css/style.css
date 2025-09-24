@@ -31,10 +31,11 @@ h3 {
     color: darkblue;
 }
 
-div[footer-data] p {
+div[data-footer] p {
     color: violet;
 }
 
-p[text-data^="independece"] {
+p[data-text^="independece"] {
     color: yellow;
+
 }
