@@ -1,0 +1,40 @@
+.menu li > a {
+    color: green;
+}
+
+h1 {
+    color: orange;
+}
+
+.container > p {
+    color: aqua;
+}
+
+.introduction-block > p {
+    color: blue;
+}
+
+.article-par p {
+    color: blueviolet;
+}
+
+h2,
+h3 {
+    color: cadetblue;
+}
+
+#location-title ~ p {
+    color: yellowgreen;
+}
+
+.name-title + p {
+    color: darkblue;
+}
+
+div[footer-data] p {
+    color: violet;
+}
+
+p[text-data^="independece"] {
+    color: yellow;
+}
